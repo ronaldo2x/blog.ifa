@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Democracia Cromática — Ciência, Daltonismo e Acessibilidade Visual</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho Principal da Página -->
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="brand">
+                <h1>DEMOCRACIA CROMÁTICA</h1>
+                <p class="tagline">Portal de Divulgação Científica e Design Inclusivo</p>
+            </div>
+            <nav class="nav-menu" aria-label="Navegação Principal">
+                <ul>
+                    <li><a href="#objetivo">O Projeto</a></li>
+                    <li><a href="#fisiologia">Fisiologia</a></li>
+                    <li><a href="#classificacao">Classificação</a></li>
+                    <li><a href="#diagnostico">Diagnóstico</a></li>
+                    <li><a href="#sistemas">Códigos Gráficos</a></li>
+                    <li><a href="#tecnologia">Tecnologia</a></li>
+                    <li><a href="#design-guia">Boas Práticas</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section com Título de Impacto -->
+        <section class="hero-section">
+            <div class="container">
+                <span class="badge">Pesquisa &amp; Engenharia Biomédica</span>
+                <h1>Aprenda sobre daltonismo com base na ciência e no design acessível</h1>
+                <p class="hero-lead">
+                    Uma abordagem aprofundada sobre a percepção cromática, as limitações da retina humana e as soluções tecnológicas e gráficas voltadas à promoção da autonomia de pessoas com discromatopsia.
+                </p>
+                <div class="stats-bar">
+                    <div class="stat-card">
+                        <span class="stat-number">8%</span>
+                        <span class="stat-text">dos homens no mundo são afetados por deficiências cromáticas</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">0,4%</span>
+                        <span class="stat-text">das mulheres possuem algum grau de daltonismo</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number">10%</span>
+                        <span class="stat-text">da população brasileira possui o distúrbio ou alterações visuais similares</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 1: Objetivo do Projeto -->
+        <section id="objetivo" class="section-block">
+            <div class="container">
+                <header class="section-title">
+                    <h2>Objetivo do Projeto de Pesquisa</h2>
+                    <p class="subheading">Promovendo a independência física, emocional e a inclusão social</p>
+                </header>
+                <div class="content-box highlight-box">
+                    <p>
+                        O objetivo central deste projeto de divulgação científica é investigar, documentar e disseminar soluções de <strong>Design Inclusivo</strong> e ferramentas da <strong>Engenharia Biomédica</strong> desenvolvidas para suprir as necessidades de identificação de cores em indivíduos com daltonismo e baixa visão. Compreendendo a cor como um elemento fundamental de informação em sinalizações, mapas e interfaces computacionais, o projeto analisa desde códigos de representação por símbolos (como o <em>ColorADD</em> e o <em>Feelipa Color Code</em>) até o desenvolvimento de algoritmos com <strong>Lógica Fuzzy</strong> para o processamento digital de imagens adaptativas em tempo real. O foco é assegurar que a informação visual seja democrática, universal e livre de barreiras excludentes.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 2: Fisiologia da Visão -->
+        <section id="fisiologia" class="section-block bg-accent">
+            <div class="container">
+                <header class="section-title">
+                    <h2>Fundamentação Fisiológica da Percepção Cromática</h2>
+                    <p class="subheading">Como o olho humano processa os comprimentos de onda da luz</p>
+                </header>
+                <div class="grid-layout three-columns">
+                    <article class="info-card">
+                        <div class="icon">👁️</div>
+                        <h3>Fotorreceptores da Retina</h3>
+                        <p>
+                            A retina humana possui duas células fotorreceptoras principais: os bastonetes (sensíveis à luminosidade) e os <strong>cones</strong> (responsáveis pela visão das cores sob luz abundante). Existem três classes de cones, otimizadas para faixas específicas do espectro visível: curtas (azul), médias (verde) e longas (vermelho).
+                        </p>
+                    </article>
+
+                    <article class="info-card">
+                        <div class="icon">🧬</div>
+                        <h3>Genética e Transmissão</h3>
+                        <p>
+                            A discromatopsia tem origem predominantemente genética, com herança recessiva ligada ao cromossomo X. Por possuírem apenas um cromossomo X, os homens são significativamente mais suscetíveis à anomalia. Doenças como esclerose, diabetes e lesões oculares também podem acarretar em perda cromática adquirida.
+                        </p>
+                    </article>
+
+                    <article class="info-card">
+                        <div class="icon">💡</div>
+                        <h3>Sensibilidade Compensatória</h3>
+                        <p>
+                            Estudos demonstram que, para compensar a dificuldade em distinguir certas tonalidades, indivíduos daltônicos costumam desenvolver uma sensibilidade aumentada a variações de brilho, saturação e tonalidades do azul.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 3: Classificação do Daltonismo -->
+        <section id="classificacao" class="section-block">
+            <div class="container">
+                <header class="section-title">
+                    <h2>Classificação Científica das Discromatopsias</h2>
+                    <p class="subheading">A variação nos tipos e níveis de severidade no comprometimento fotorreceptor</p>
+                </header>
+                <div class="taxonomy-table-wrapper">
+                    <table class="taxonomy-table">
+                        <thead>
+                            <tr>
+                                <th>Categoria</th>
+                                <th>Subtipo</th>
+                                <th>Mecanismo Fisiológico</th>
+                                <th>Efeito na Percepção</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td rowspan="3"><strong>Tricromatismo Anômalo</strong><br><small>(Disfunção parcial nos cones)</small></td>
+                                <td>Protanomalia</td>
+                                <td>Desvio na curva do fotorreceptor do vermelho.</td>
+                                <td>Sensibilidade reduzida a tons vermelhos.</td>
+                            </tr>
+                            <tr>
+                                <td>Deuteranomalia</td>
+                                <td>Desvio no fotorreceptor do verde.</td>
+                                <td>Menor sensibilidade ao espectro do verde.</td>
+                            </tr>
+                            <tr>
+                                <td>Tritanomalia</td>
+                                <td>Anomalia nos cones de onda curta (azul).</td>
+                                <td>Dificuldade na faixa azul-amarelo.</td>
+                            </tr>
+                            <tr>
+                                <td rowspan="3"><strong>Dicromatismo</strong><br><small>(Ausência total de um cone)</small></td>
+                                <td>Protanopia</td>
+                                <td>Falta completa de fotorreceptores para luz vermelha.</td>
+                                <td>Incapacidade de identificar o vermelho.</td>
+                            </tr>
+                            <tr>
+                                <td>Deuteranopia</td>
+                                <td>Falta completa de fotorreceptores para luz verde.</td>
+                                <td>Incapacidade de reconhecer a cor verde.</td>
+                            </tr>
+                            <tr>
+                                <td>Tritanopia</td>
+                                <td>Ausência de cones para comprimentos curtos.</td>
+                                <td>Rara incapaciade de ver azul/amarelo (0,0001%).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Acromapsia</strong></td>
+                                <td>Cegueira Total de Cores</td>
+                                <td>Inatividade completa dos cones da fóvea retiniana.</td>
+                                <td>Visão estritamente restrita a tons de cinza.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 4: Diagnóstico e Ferramentas Computacionais -->
+        <section id="diagnostico" class="section-block bg-accent">
+            <div class="container">
+                <header class="section-title">
+                    <h2>Métodos de Diagnóstico e Avaliação Diagnóstica</h2>
+                    <p class="subheading">Do teste clássico de Ishihara ao diagnóstico computacional parametrizado</p>
+                </header>
+                <div class="grid-layout two-columns">
+                    <div class="content-card">
+                        <h3>Testes de Discriminação de Ishihara</h3>
+                        <p>
+                            O Teste de Ishihara é a ferramenta clínica mais popular e consagrada para avaliação rápida do daltonismo congênito. É composto por pranchas pseudoisocromáticas contendo arranjos de círculos de cores e tamanhos variados que formam números ou figuras percebidas apenas por indivíduos com visão padrão ou com tipos específicos de daltonismo.
+                        </p>
+                    </div>
+                    <div class="content-card">
+                        <h3>Ferramenta DaltonTest (Análise Fuzzy)</h3>
+                        <p>
+                            Como a gravidade do daltonismo varia entre pessoas, a ferramenta computacional <em>DaltonTest</em> aplica um teste de Ishihara customizado com pesos parametrizados e abordagens nebulosas (Lógica Fuzzy). O sistema quantifica exatamente o grau de protanomalia e deuteranomalia do paciente para calibrar correções digitais customizadas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 5: Sistemas Gráficos -->
+        <section id="sistemas" class="section-block">
+            <div class="container">
+                <header class="section-title">
+                    <h2>Sistemas Gráficos de Identificação de Cor</h2>
+                    <p class="subheading">Códigos de símbolos que traduzem e racionalizam a teoria das cores</p>
+                </header>
+                <div class="grid-layout two-columns">
+                    <article class="feature-box">
+                        <span class="system-tag">Sistema Universal</span>
+                        <h3>ColorADD</h3>
+                        <p>
+                            Criado pelo designer português Miguel Neiva, o <strong>ColorADD</strong> utiliza formas geométricas monocromáticas para representar as cores primárias (vermelho, amarelo e azul), o preto e o branco. Pela combinação desses símbolos, o daltônico consegue entender não só qual é a cor, mas também como ela é composta (ex: azul + amarelo = verde). É amplamente adotado em metrôs, hospitais, lápis de cor e produtos comerciais.
+                        </p>
+                    </article>
+
+                    <article class="feature-box">
+                        <span class="system-tag">Acessibilidade Tátil</span>
+                        <h3>Feelipa Color Code</h3>
+                        <p>
+                            Desenvolvido por Filipa Nogueira Pires, o <strong>Feelipa</strong> associa cores a formas geométricas simples (quadrado = vermelho, triângulo = amarelo, círculo = azul) reproduzidas em relevo tátil. Inspirado nos conceitos de linguagem elementar da Bauhaus, possibilita a identificação autônoma de cores por pessoas daltônicas, com baixa visão ou totalmente cegas.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 6: Tecnologias e Filtros Adaptativos -->
+        <section id="tecnologia" class="section-block bg-accent">
+            <div class="container">
+                <header class="section-title">
+                    <h2>Tecnologias de Correção e Filtros Digitais</h2>
+                    <p class="subheading">Artifícios ópticos e algoritmos de processamento de imagem em espaço LMS</p>
+                </header>
+                <div class="grid-layout two-columns">
+                    <div class="tech-card">
+                        <h3>Lentes Corretivas (EnChroma &amp; ColorMax)</h3>
+                        <p>
+                            Óculos como os das marcas ColorMax e EnChroma utilizam filtros que alteram a composição espectral da luz antes de ela atingir o olho, filtrando comprimentos de onda sobrepostos entre o vermelho e o verde. Embora melhorem a saturação para casos de protanopia e deuteranopia, essas lentes não revertem a anomalia e não têm efeito em casos de acromapsia ou tritanopia.
+                        </p>
+                    </div>
+
+                    <div class="tech-card">
+                        <h3>Filtro Computacional DaltonCor</h3>
+                        <p>
+                            Desenvolvido no meio acadêmico, o software <em>DaltonCor</em> converte dados do modelo RGB para o espaço de cor LMS (modelo dos fotorreceptores humanos). Ele reatribui valores para bandas de cor preservadas e aplica equalização de histograma para aumentar o contraste visual e devolver informações escondidas em imagens para daltônicos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 7: Guia Prático para Designers -->
+        <section id="design-guia" class="section-block">
+            <div class="container">
+                <header class="section-title">
+                    <h2>Recomendações do Color Universal Design (CUD)</h2>
+                    <p class="subheading">Diretrizes projetuais para criação de mapas, marcas e interfaces acessíveis</p>
+                </header>
+                <div class="guidelines-list">
+                    <div class="guide-item">
+                        <span class="guide-number">01</span>
+                        <div>
+                            <h4>Nunca confie apenas na cor para transmitir uma mensagem</h4>
+                            <p>Combine a cor com texto, ícones, hachuras ou formas para garantir que a informação não seja perdida se a cor for indistinguível.</p>
+                        </div>
+                    </div>
+                    <div class="guide-item">
+                        <span class="guide-number">02</span>
+                        <div>
+                            <h4>Aumente o contraste de luminância e brilho</h4>
+                            <p>Daltônicos utilizam variações de brilho e saturação para diferenciar tons. Evite colocar cores de mesma intensidade lado a lado (ex: verde e vermelho com mesmo brilho).</p>
+                        </div>
+                    </div>
+                    <div class="guide-item">
+                        <span class="guide-number">03</span>
+                        <div>
+                            <h4>Aproveite a precisão na percepção do Azul</h4>
+                            <p>Tonalidades de azul são percebidas com alta clareza por daltônicos afetados por protanopia e deuteranopia. Utilize o azul para criar contrastes seguros com tons quentes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 8: FAQ / Mitos e Verdades (Sem JS - Usando <details>) -->
+        <section id="faq" class="section-block bg-accent">
+            <div class="container">
+                <header class="section-title">
+                    <h2>Mitos e Verdades Frequentes (FAQ)</h2>
+                    <p class="subheading">Esclarecendo dúvidas comuns sobre a discromatopsia com base científica</p>
+                </header>
+                <div class="faq-accordion">
+                    <details class="faq-item">
+                        <summary>Pessoas daltônicas enxergam apenas em preto e branco?</summary>
+                        <div class="faq-content">
+                            <p><strong>Mito.</strong> A grande maioria das pessoas daltônicas enxerga cores, mas possui dificuldade em diferenciar matizes específicos dentro do espectro do verde e do vermelho. A visão exclusiva em tons de cinza (acromapsia) é uma condição extremamente rara.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>O daltonismo afeta mais homens do que mulheres?</summary>
+                        <div class="faq-content">
+                            <p><strong>Verdade.</strong> Por ser uma mutação genética recessiva no cromossomo X, cerca de 8% dos homens são afetados, enquanto nas mulheres a taxa é de aproximadamente 0,4% a 0,5%.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>É possível ter daltonismo e só descobrir na idade adulta?</summary>
+                        <div class="faq-content">
+                            <p><strong>Verdade.</strong> Como o indivíduo daltônico nasce com a condição e aprende a nomear objetos pelas convenções sociais (sabe que uma folha é "verde" porque aprendeu assim), é muito comum levar anos para perceber o distúrbio.</p>
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Óculos de daltonismo conseguem curar a visão cromática?</summary>
+                        <div class="faq-content">
+                            <p><strong>Mito.</strong> As lentes filtram o espectro luminoso para aumentar o contraste de certos tons, facilitando a diferenciação visual de daltônicos protan/deutan, mas não alteram a fisiologia dos fotorreceptores e não funcionam para todos os tipos.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3 class="footer-title">Democracia Cromática</h3>
+                <p>Portal acadêmico de conscientização e divulgação científica voltado ao Design Inclusivo e Acessibilidade Visual.</p>
+            </div>
+            <div>
+                <h4>Referências Científicas</h4>
+                <p>Baseado nos estudos de Henriques et al. (2016) e Lee &amp; Santos (2008) sobre projetos inclusivos e ferramentas adaptativas.</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 Portal Ciência &amp; Acessibilidade Visual. Conteúdo educativo sob Licença Creative Commons.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+/* ==========================================================================
+   CONFIGURAÇÕES GERAIS E VARIÁVEIS CSS (SISTEMA DESIGN)
+   ========================================================================== */
+:root {
+    --primary-color: #0d253f;      /* Azul Noturno Profundo */
+    --secondary-color: #01b4e4;    /* Azul Ciano Vibrante */
+    --accent-color: #90cea1;       /* Verde Menta Suave */
+    --bg-main: #ffffff;
+    --bg-alt: #f4f7f6;            /* Cinza Claro Científico */
+    --text-dark: #1e293b;         /* Grafite */
+    --text-muted: #64748b;        /* Cinza Médio */
+    --border-color: #e2e8f0;
+    
+    --font-heading: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    --font-body: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    
+    --max-width: 1140px;
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.05);
+    --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.7;
+    color: var(--text-dark);
+    background-color: var(--bg-main);
+}
+
+.container {
+    width: 90%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   CABEÇALHO E NAVEGAÇÃO
+   ========================================================================== */
+.main-header {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+.brand h1 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+}
+
+.brand .tagline {
+    font-size: 0.8rem;
+    color: var(--secondary-color);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 18px;
+}
+
+.nav-menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.nav-menu a:hover {
+    color: var(--secondary-color);
+}
+
+/* ==========================================================================
+   HERO SECTION
+   ========================================================================== */
+.hero-section {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #1e3a8a 100%);
+    color: #ffffff;
+    padding: 80px 0 60px 0;
+}
+
+.badge {
+    display: inline-block;
+    background-color: rgba(1, 180, 228, 0.2);
+    color: var(--secondary-color);
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    border: 1px solid var(--secondary-color);
+}
+
+.hero-section h1 {
+    font-size: 2.8rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.hero-lead {
+    font-size: 1.2rem;
+    color: #cbd5e1;
+    max-width: 850px;
+    margin-bottom: 40px;
+}
+
+.stats-bar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(5px);
+    padding: 20px;
+    border-radius: var(--radius-sm);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: var(--secondary-color);
+}
+
+.stat-text {
+    font-size: 0.85rem;
+    color: #e2e8f0;
+}
+
+/* ==========================================================================
+   ESTRUTURA DE SEÇÕES
+   ========================================================================== */
+.section-block {
+    padding: 80px 0;
+}
+
+.bg-accent {
+    background-color: var(--bg-alt);
+}
+
+.section-title {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+}
+
+.section-title h2 {
+    font-size: 2.1rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.subheading {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+}
+
+/* Caixa em Destaque */
+.highlight-box {
+    background-color: #ffffff;
+    border-left: 6px solid var(--secondary-color);
+    padding: 35px;
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-soft);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* Layouts em Grid */
+.grid-layout {
+    display: grid;
+    gap: 30px;
+}
+
+.two-columns {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
+.three-columns {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* Cards Gerais */
+.info-card, .content-card, .tech-card, .feature-box {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover, .content-card:hover, .tech-card:hover, .feature-box:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+.info-card .icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.info-card h3, .content-card h3, .tech-card h3, .feature-box h3 {
+    font-size: 1.3rem;
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.system-tag {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+/* TABELA DE TAXONOMIA */
+.taxonomy-table-wrapper {
+    overflow-x: auto;
+    background: #ffffff;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-soft);
+    border: 1px solid var(--border-color);
+}
+
+.taxonomy-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.taxonomy-table th, .taxonomy-table td {
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.taxonomy-table th {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.taxonomy-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* GUIA DE DESIGN */
+.guidelines-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.guide-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--border-color);
+}
+
+.guide-number {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--secondary-color);
+    line-height: 1;
+}
+
+.guide-item h4 {
+    font-size: 1.1rem;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+/* FAQ ACCORDION (Sem Javascript, usando HTML <details>) */
+.faq-accordion {
+    max-width: 850px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.faq-item {
+    background-color: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+}
+
+.faq-item summary {
+    padding: 20px;
+    font-weight: 700;
+    color: var(--primary-color);
+    cursor: pointer;
+    font-size: 1.05rem;
+    list-style: none;
+    position: relative;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: '+';
+    position: absolute;
+    right: 20px;
+    font-size: 1.4rem;
+    color: var(--secondary-color);
+}
+
+.faq-item[open] summary::after {
+    content: '−';
+}
+
+.faq-content {
+    padding: 0 20px 20px 20px;
+    color: var(--text-dark);
+}
+
+/* RODAPÉ */
+.main-footer {
+    background-color: var(--primary-color);
+    color: #94a3b8;
+    padding: 50px 0 20px 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-title {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.footer-grid h4 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+    font-size: 0.85rem;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .nav-menu ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+}
+
